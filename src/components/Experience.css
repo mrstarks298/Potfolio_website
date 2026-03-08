@@ -1,0 +1,72 @@
+/* ==================== EXPERIENCE SECTION ==================== */
+
+.experience {
+  padding: 96px 24px;
+}
+
+.experience-container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.experience h2 {
+  font-size: 36px;
+  font-weight: 900;
+  background: linear-gradient(to right, #f425af, #a78bfa, #ec4899);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 64px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.exp-icon {
+  font-size: 36px;
+}
+
+.experience-lines {
+  max-width: 920px;
+}
+
+.experience-lines h3 {
+  font-size: 24px;
+  font-weight: 700;
+  background: linear-gradient(to right, #f425af, #a78bfa, #ec4899);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 0 0 8px;
+}
+
+.company {
+  color: #cbd5e0;
+  font-weight: 500;
+  margin: 0 0 18px;
+}
+
+.experience-lines p {
+  color: #cbd5e0;
+  line-height: 1.85;
+  margin: 0 0 12px;
+}
+
+.exp-point {
+  position: relative;
+  padding-left: 18px;
+}
+
+.exp-point::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: #f425af;
+  font-weight: 700;
+}
+
+.highlight {
+  color: white;
+  font-weight: 600;
+}

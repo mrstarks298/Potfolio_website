@@ -1,0 +1,63 @@
+/* ==================== FLOATING AI BUTTON ==================== */
+
+.ai-button {
+  position: fixed;
+  bottom: 32px;
+  right: 32px;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #f425af;
+  border: none;
+  color: white;
+  font-size: 32px;
+  cursor: pointer;
+  box-shadow: 0 0 20px rgba(244, 37, 175, 0.4);
+  transition: all 0.3s ease;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ai-button:hover {
+  box-shadow: 0 0 30px rgba(244, 37, 175, 0.6);
+  transform: scale(1.1);
+}
+
+.ai-button:active {
+  transform: scale(0.9);
+}
+
+.ai-tooltip {
+  position: absolute;
+  bottom: 100%;
+  right: 0;
+  margin-bottom: 16px;
+  width: 200px;
+  background: #1e1b2e;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #cbd5e0;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+  white-space: normal;
+}
+
+.ai-button:hover .ai-tooltip {
+  opacity: 1;
+}
+
+@media (max-width: 768px) {
+  .ai-button {
+    width: 56px;
+    height: 56px;
+    font-size: 24px;
+    bottom: 24px;
+    right: 24px;
+  }
+}
